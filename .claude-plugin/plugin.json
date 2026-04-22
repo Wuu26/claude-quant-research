@@ -1,0 +1,9 @@
+{
+  "name": "quant-research",
+  "description": "Quantitative research skills for stock analysis, market news, HK capital flow, and daily reports. Supports English and Chinese.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Insu Ng",
+    "url": "https://github.com/Wuu26"
+  }
+}
